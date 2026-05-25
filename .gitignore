@@ -1,0 +1,14 @@
+## Terraform local artifacts
+**/.terraform/
+**/.terraform.lock.hcl
+**/.terraform.tfstate.lock.info
+**/terraform.tfstate
+**/terraform.tfstate.*
+**/*.tfplan
+**/crash.log
+
+## Sensitive local variable files
+**/terraform.tfvars
+!**/terraform.tfvars.example
+**/*.auto.tfvars
+**/*.auto.tfvars.json

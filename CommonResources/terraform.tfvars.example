@@ -1,0 +1,35 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+tenant_id       = "00000000-0000-0000-0000-000000000000"
+
+// Selector to control resource creation
+selector = {
+  "rg"     = "No" // Create Resource Group
+  "groups" = "No" // Create AD Groups and Role Assignments
+  "vnet"   = "No" // Create VNet, Subnets and Peering
+  "apps"   = "No" // Create AD Apps and Secret
+  "spn"    = "No" // Create DevOps Service Connection on Deployment App
+}
+
+// Common
+rg_name  = "example-rg"
+location = "eastus"
+
+// Apps
+redirect_uris = ["https://example.com/callback"]
+
+// Vnet
+address_prefix = "10.0.0.0"
+vnet_name      = "example-vnet"
+root_vnet_name = "example-root-vnet"
+
+// DevOps
+pat     = "dummy-personal-access-token"
+org     = "example-org"
+project = "example-project"
+
+// Tags
+tags = {
+  "Creator" = "example-creator"
+  "Client"  = "example-client"
+  "Env"     = "example-env"
+}

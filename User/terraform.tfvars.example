@@ -1,0 +1,7 @@
+tenant_id = "00000000-0000-0000-0000-000000000000"
+
+type = "Guest" // Allowed values New or Guest
+
+// User Creation
+user_email = "user@example.com"
+user_name  = "Example User"

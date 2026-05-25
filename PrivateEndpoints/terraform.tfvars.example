@@ -1,0 +1,23 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+// Selector to control resource creation
+selector = {
+  "apps" = "No" // Create Private Endpoints for App Services
+  "blob" = "No" // Create Private Endpoints for Storage Accounts
+  "sql"  = "No" // Create Private Endpoint for SQL Server
+}
+
+// Private Endpoints & Twingate
+rg_name                 = "example-rg"
+vnet_name               = "example-vnet"
+twingate_api_token      = "dummy-twingate-api-token"
+twingate_network        = "example-network"
+twingate_remote_network = "example-remote-network"
+twingate_group_id       = "example-group-id" // Example group id
+
+// Tags
+tags = {
+  "Creator" = "example-creator"
+  "Client"  = "example-client"
+  "Env"     = "example-env"
+}
